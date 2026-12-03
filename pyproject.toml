@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-private-repos-wrapped"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.1,<13", "python-dotenv>=1,<2"]
+
+[project.scripts]
+github-wrapped = "wrapped.cli:main"
+
+[tool.setuptools]
+packages = ["wrapped"]
